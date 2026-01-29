@@ -1,0 +1,32 @@
+{
+  "name": "cinematic-pipeline",
+  "version": "0.1.0",
+  "description": "Dialogue-to-cinematic-video pipeline based on 'The Script is All You Need' paper",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "example": "npx ts-node examples/basic.ts",
+    "test": "npx ts-node examples/test-scripter.ts"
+  },
+  "keywords": [
+    "video-generation",
+    "cinematic",
+    "ai",
+    "ltx",
+    "claude"
+  ],
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@fal-ai/client": "^1.8.4",
+    "dotenv": "^17.2.3",
+    "replicate": "^1.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.0"
+  }
+}
